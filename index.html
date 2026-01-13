@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SI MAMA - Especialistas en Lactancia</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header y Navegación -->
+    <header>
+        <div class="container header-content">
+            <a href="#" class="logo">
+                <div class="logo-icon"><i class="fas fa-heart"></i></div>
+                <div>
+                    <h1>SI <span>MAMA</span></h1>
+                    <div class="tagline">ESPECIALISTA EN LACTANCIA</div>
+                </div>
+            </a>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="#inicio" class="active">Inicio</a></li>
+                    <li><a href="#catalogo">Catálogo</a></li>
+                    <li><a href="#manuales">Extractores Manuales</a></li>
+                    <li><a href="#electronicos">Extractores Eléctricos</a></li>
+                    <li><a href="#accesorios">Accesorios</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                    <li class="cart-icon" id="cartIcon">
+                        <a href="#"><i class="fas fa-shopping-cart"></i></a>
+                        <span class="cart-count" id="cartCount">0</span>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Sección Hero -->
+    <section class="hero" id="inicio">
+        <div class="container">
+            <h2>¿No sabes qué extractor de leche adquirir?</h2>
+            <p>Te ofrecemos una gama de extractores de lactancia materna y realizamos demostraciones en domicilios, hospitales, clínicas, etc. para que escojas tu extractor según tu necesidad.</p>
+            <a href="tel:+59162303015" class="hero-contact">
+                <i class="fas fa-phone-alt"></i> Inf. 62303015
+            </a>
+        </div>
+    </section>
+
+    <!-- Sección Catálogo -->
+    <section id="catalogo">
+        <div class="container">
+            <h2>Catálogo 2026</h2>
+            <p class="section-subtitle">La leche materna es amor, convertido en alimento...</p>
+            
+            <div class="category-tabs">
+                <button class="tab-btn active" data-category="all">Todos los productos</button>
+                <button class="tab-btn" data-category="manual">Extractores Manuales</button>
+                <button class="tab-btn" data-category="electric">Extractores Eléctricos</button>
+                <button class="tab-btn" data-category="accessories">Accesorios</button>
+            </div>
+            
+            <div class="products-grid" id="productsContainer">
+                <!-- Los productos se cargarán dinámicamente -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Extractores Manuales -->
+    <section id="manuales" style="background-color: #f8f9fa;">
+        <div class="container">
+            <h2>Extractores Manuales</h2>
+            <p class="section-subtitle">Extracción suave y controlada al ritmo que necesitas</p>
+            
+            <div class="products-grid" id="manualProducts">
+                <!-- Los productos manuales se cargarán dinámicamente -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Extractores Eléctricos -->
+    <section id="electronicos">
+        <div class="container">
+            <h2>Extractores Eléctricos</h2>
+            <p class="section-subtitle">Tecnología avanzada para una lactancia cómoda y eficiente</p>
+            
+            <div class="products-grid" id="electricProducts">
+                <!-- Los productos eléctricos se cargarán dinámicamente -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Accesorios -->
+    <section id="accesorios" style="background-color: #f8f9fa;">
+        <div class="container">
+            <h2>Accesorios para Lactancia</h2>
+            <p class="section-subtitle">Todo lo que necesitas para una lactancia exitosa</p>
+            
+            <div class="products-grid" id="accessoryProducts">
+                <!-- Los accesorios se cargarán dinámicamente -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Contacto -->
+    <section id="contacto">
+        <div class="container">
+            <h2>Contáctanos</h2>
+            <p class="section-subtitle">¿Tienes dudas sobre qué extractor elegir? ¡Te asesoramos!</p>
+            
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Información de contacto</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <strong>Teléfono:</strong><br>
+                            <a href="tel:+59162303015">+591 62303015</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <strong>Servicios:</strong><br>
+                            Demostraciones en domicilios, hospitales, clínicas
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-user-check"></i>
+                        <div>
+                            <strong>Asesoría personalizada:</strong><br>
+                            Te ayudamos a elegir el extractor según tu necesidad
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-graduation-cap"></i>
+                        <div>
+                            <strong>Capacitación incluida:</strong><br>
+                            Te enseñamos uso adecuado, esterilización y ensamblado
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3>Envíanos un mensaje</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Nombre completo *</label>
+                            <input type="text" id="name" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Correo electrónico *</label>
+                            <input type="email" id="email" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Teléfono *</label>
+                            <input type="tel" id="phone" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Asunto *</label>
+                            <input type="text" id="subject" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Mensaje *</label>
+                            <textarea id="message" class="form-control" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn-submit">
+                            <i class="fas fa-paper-plane"></i> Enviar Mensaje
+                        </button>
+                    </form>
+                    
+                    <div class="success-message" id="successMessage">
+                        <i class="fas fa-check-circle"></i> ¡Mensaje enviado con éxito! Nos pondremos en contacto contigo pronto.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>SI MAMA</h3>
+                    <p>Especialistas en lactancia materna. Te ayudamos a elegir el extractor perfecto según tus necesidades y te enseñamos su uso correcto.</p>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/share/16snSkvGAB/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/59162303015" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Catálogo</h3>
+                    <a href="#manuales">Extractores Manuales</a>
+                    <a href="#electronicos">Extractores Eléctricos</a>
+                    <a href="#accesorios">Accesorios</a>
+                    <a href="#accesorios">Calentador de Biberones</a>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contacto</h3>
+                    <p><i class="fas fa-phone"></i> +591 62303015</p>
+                    <p>Demostraciones en domicilios, hospitales y clínicas</p>
+                    <p>Te asesoramos en la creación de tu banco de leche</p>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2026 SI MAMA - Especialistas en Lactancia. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Flotante -->
+    <a href="https://wa.me/59162303015?text=Hola%20SI%20MAMA,%20quiero%20información%20sobre%20extractores%20de%20leche" 
+       target="_blank" class="whatsapp-float">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Modal para datos del cliente -->
+    <div class="modal-overlay" id="clientModal">
+        <div class="modal">
+            <h3><i class="fas fa-user"></i> Información para el pedido</h3>
+            <p>Por favor, completa tus datos para enviar el pedido por WhatsApp:</p>
+            
+            <div class="form-group">
+                <label for="clientName">Nombre completo *</label>
+                <input type="text" id="clientName" class="form-control" placeholder="Tu nombre completo" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="clientPhone">Teléfono *</label>
+                <input type="tel" id="clientPhone" class="form-control" placeholder="Ej: 71234567" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="clientAddress">Dirección (para envío)</label>
+                <input type="text" id="clientAddress" class="form-control" placeholder="Zona, calle, número">
+            </div>
+            
+            <div class="form-group">
+                <label for="clientNotes">Notas adicionales</label>
+                <textarea id="clientNotes" class="form-control" placeholder="Indicaciones adicionales, horarios preferidos, etc." rows="3"></textarea>
+            </div>
+            
+            <div class="modal-buttons">
+                <button class="btn-cancel" id="cancelOrder">Cancelar</button>
+                <button class="btn-confirm" id="confirmOrder">
+                    <i class="fab fa-whatsapp"></i> Enviar por WhatsApp
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Carrito de compras -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3><i class="fas fa-shopping-cart"></i> Tu Carrito</h3>
+            <button class="close-cart" id="closeCart">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        
+        <div class="cart-items" id="cartItems">
+            <div class="empty-cart" id="emptyCart">
+                <p>Tu carrito está vacío</p>
+                <p style="font-size: 0.9rem; color: #666; margin-top: 10px;">Agrega productos desde el catálogo</p>
+            </div>
+        </div>
+        
+        <div class="cart-total" id="cartTotal" style="display: none;">
+            Total: <span id="totalAmount">0</span> Bs.
+        </div>
+        
+        <button class="cart-checkout" id="checkoutBtn" style="display: none;">
+            <i class="fas fa-check"></i> Finalizar Pedido
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
